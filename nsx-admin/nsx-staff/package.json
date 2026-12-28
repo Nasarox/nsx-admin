@@ -1,0 +1,26 @@
+{
+  "name": "nsx-staff",
+  "version": "0.1.0",
+  "author": "NSX",
+  "description": "Raccourcis staff : noclip d'hmp-admin sur une touche (F2 par défaut, modifiable dans Contrôles) et indicateur d'invisibilité à l'écran.",
+  "mafiahub": {
+    "serverScripts": [
+      "dist/server.js"
+    ],
+    "clientScripts": [
+      "dist/client.js"
+    ],
+    "files": [
+      "dist/client.js",
+      "dist/index.html",
+      "dist/arcanum/**"
+    ],
+    "resourceDependencies": [
+      { "name": "hmp-core", "version": "0.18.0" },
+      { "name": "hmp-admin", "version": "0.18.0" },
+      { "name": "hmp-ui", "version": "0.18.0" },
+      { "name": "nsx-admin", "version": "1.1.0" }
+    ],
+    "errorBehavior": "stop"
+  }
+}

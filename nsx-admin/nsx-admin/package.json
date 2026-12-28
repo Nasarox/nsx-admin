@@ -1,0 +1,30 @@
+{
+  "name": "nsx-admin",
+  "version": "1.6.0",
+  "author": "NSX",
+  "description": "Les outils d'hmp-admin dans un menu nsx-menu (charte Arcanum).",
+  "mafiahub": {
+    "serverScripts": [
+      "dist/server.js"
+    ],
+    "clientScripts": [
+      "dist/client.js"
+    ],
+    "files": [
+      "dist/client.js"
+    ],
+    "exports": [
+      "isOnDuty",
+      "onDuty",
+      "openSheet",
+      "spawns",
+      "returns"
+    ],
+    "resourceDependencies": [
+      { "name": "hmp-admin", "version": "0.18.0" },
+      { "name": "hmp-ui", "version": "0.18.0" },
+      { "name": "nsx-menu", "version": "1.2.0" }
+    ],
+    "errorBehavior": "stop"
+  }
+}
